@@ -1,21 +1,22 @@
 import "../styles/services.css";
 import { Link } from "react-router-dom";
 import { Minus, Dumbbell, Monitor, Utensils, ChevronRight } from "lucide-react";
+import { useTranslation } from "react-i18next";
 
 const Services = () => {
+  const { t } = useTranslation();
   return (
     <section id="services" className="services">
       <div className="desktop-services">
         <div className="mobile-services">
           <span className="primary-span">
-            <Minus /> Services <Minus />
+            <Minus /> {t("services.label")} <Minus />
           </span>
 
-          <h2 className="services-h2">Choose Your Path Forward</h2>
+          <h2 className="services-h2">{t("services.title")}</h2>
 
           <p>
-            Three distinct programs designed for different needs, schedules, and
-            goals.
+            {t("services.description")}
           </p>
         </div>
 
@@ -25,18 +26,16 @@ const Services = () => {
               <Dumbbell size={16} />
             </span>
 
-            <span className="card-span">In-Person Training</span>
+            <span className="card-span">{t("services.inPersonLabel")}</span>
 
-            <h3 className="card-title">Live Training</h3>
+            <h3 className="card-title">{t("services.inPersonTitle")}</h3>
 
             <p className="card-p">
-              Individual in-person training with flexible scheduling, unlimited
-              sessions, and a custom program built specifically for your goals.
-              Your first session is free.
+              {t("services.inPersonDescription")}
             </p>
 
             <Link to="/programs/one-on-one-coaching" className="card-link">
-              View More <ChevronRight size={14} />
+              {t("services.viewMore")} <ChevronRight size={14} />
             </Link>
           </article>
 
@@ -45,18 +44,16 @@ const Services = () => {
               <Monitor size={16} />
             </span>
 
-            <span className="card-span">Train Anywhere</span>
+            <span className="card-span">{t("services.onlineLabel")}</span>
 
-            <h3 className="card-title">Online Coaching</h3>
+            <h3 className="card-title">{t("services.onlineTitle")}</h3>
 
             <p className="card-p">
-              A complete online training experience — custom weekly programs,
-              feedback to your videos, and direct support wherever you are in
-              the world.
+              {t("services.onlineDescription")}
             </p>
 
             <Link to="/programs/remote-coaching" className="card-link">
-              View More <ChevronRight size={14} />
+              {t("services.viewMore")} <ChevronRight size={14} />
             </Link>
           </article>
 
@@ -65,17 +62,16 @@ const Services = () => {
               <Utensils size={16} />
             </span>
 
-            <span className="card-span">Fuel Your Performance</span>
+            <span className="card-span">{t("services.nutritionLabel")}</span>
 
-            <h3 className="card-title">Nutrition Guidance</h3>
+            <h3 className="card-title">{t("services.nutritionTitle")}</h3>
 
             <p className="card-p">
-              Precision nutrition coaching tailored to your goals, metabolic
-              needs, and lifestyle. Science based methods.
+              {t("services.nutritionDescription")}
             </p>
 
             <Link to="/programs/nutrition-guidance" className="card-link">
-              View More <ChevronRight size={14} />
+              {t("services.viewMore")} <ChevronRight size={14} />
             </Link>
           </article>
         </div>

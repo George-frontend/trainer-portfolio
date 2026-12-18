@@ -2,8 +2,10 @@ import { MapPin } from "lucide-react";
 import instagram from "../assets/icons/instagram.svg";
 import facebook from "../assets/icons/facebook.svg";
 import "../styles/footer.css";
+import { useTranslation } from "react-i18next";
 
 const Footer = () => {
+  const { t } = useTranslation();
   return (
     <footer id="footer" className="footer">
       <div className="info">
@@ -31,7 +33,7 @@ const Footer = () => {
             target="_blank"
             rel="noopener noreferrer"
             className="follow-icons"
-            aria-label="Location on Google Maps"
+            aria-label={t("footer.locationLabel")}
           >
             <MapPin size={16} />
           </a>
@@ -41,7 +43,7 @@ const Footer = () => {
       <hr className="footer-line" />
 
       <span className="footer-span">
-        © 2026 Venelin Hristov. All rights reserved.
+        {t("footer.copyright")}
       </span>
     </footer>
   );

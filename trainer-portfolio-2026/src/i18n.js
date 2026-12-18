@@ -16,4 +16,11 @@ i18n
     interpolation: { escapeValue: false },
   });
 
+const updateDocumentLanguage = (language) => {
+  document.documentElement.lang = language?.startsWith("bg") ? "bg" : "en";
+};
+
+updateDocumentLanguage(i18n.resolvedLanguage);
+i18n.on("languageChanged", updateDocumentLanguage);
+
 export default i18n;

@@ -10,34 +10,34 @@ import {
   Calendar,
 } from "lucide-react";
 import "../styles/program-pages.css";
+import { useTranslation } from "react-i18next";
 
 const NutritionGuidance = () => {
+  const { t } = useTranslation();
   return (
     <>
       <section className="program-hero">
         <Link to="/" className="back-link">
-          <ArrowLeft size={16} /> Back to Home
+          <ArrowLeft size={16} /> {t("programCommon.backToHome")}
         </Link>
 
         <span className="program-icon">
           <Utensils />
         </span>
 
-        <span className="program-label">SUSTAINABLE RESULTS</span>
+        <span className="program-label">{t("nutrition.label")}</span>
 
-        <h1 className="program-h1">A Strategy Built Around Your Life.</h1>
+        <h1 className="program-h1">{t("nutrition.title")}</h1>
 
         <p className="program-description">
-          An individual nutrition plan built on proven, sustainable methods
-          designed to help you reach your goals without deprivation, without
-          stress, and without sacrificing the things you enjoy.
+          {t("nutrition.description")}
         </p>
       </section>
 
       <section className="program-features">
-        <span className="primary-span">What You Get</span>
+        <span className="primary-span">{t("programCommon.whatYouGet")}</span>
 
-        <h2 className="features-h2">Everything That Is Included</h2>
+        <h2 className="features-h2">{t("programCommon.everythingIncluded")}</h2>
 
         <div className="features-grid">
           <article className="feature-card">
@@ -45,11 +45,10 @@ const NutritionGuidance = () => {
               <Target />
             </span>
 
-            <h3 className="feature-title">Individual Strategy</h3>
+            <h3 className="feature-title">{t("nutrition.features.strategyTitle")}</h3>
 
             <p className="feature-p">
-              A personalized nutrition plan tailored to your goals, lifestyle,
-              food preferences, and daily schedule.
+              {t("nutrition.features.strategyDescription")}
             </p>
           </article>
 
@@ -58,11 +57,10 @@ const NutritionGuidance = () => {
               <Award />
             </span>
 
-            <h3 className="feature-title">Proven & Sustainable Methods</h3>
+            <h3 className="feature-title">{t("nutrition.features.methodsTitle")}</h3>
 
             <p className="feature-p">
-              Evidence-based strategies that produce real, lasting results no
-              fad diets, no extreme approaches.
+              {t("nutrition.features.methodsDescription")}
             </p>
           </article>
 
@@ -71,12 +69,10 @@ const NutritionGuidance = () => {
               <Check />
             </span>
 
-            <h3 className="feature-title">No Deprivation</h3>
+            <h3 className="feature-title">{t("nutrition.features.deprivationTitle")}</h3>
 
             <p className="feature-p">
-              No foods are off the table. You will learn how to include
-              everything you enjoy while still consistently moving toward your
-              goals.
+              {t("nutrition.features.deprivationDescription")}
             </p>
           </article>
 
@@ -85,11 +81,10 @@ const NutritionGuidance = () => {
               <Clock />
             </span>
 
-            <h3 className="feature-title">No Stress</h3>
+            <h3 className="feature-title">{t("nutrition.features.stressTitle")}</h3>
 
             <p className="feature-p">
-              Simple, clear guidelines that integrate into your real life
-              without obsessing over every meal or feeling anxious about food.
+              {t("nutrition.features.stressDescription")}
             </p>
           </article>
 
@@ -98,11 +93,10 @@ const NutritionGuidance = () => {
               <BarChart2 />
             </span>
 
-            <h3 className="feature-title">Progress Tracking</h3>
+            <h3 className="feature-title">{t("nutrition.features.trackingTitle")}</h3>
 
             <p className="feature-p">
-              Regular check-ins to review your data and evaluate how your body
-              is responding. Nothing is guesswork.
+              {t("nutrition.features.trackingDescription")}
             </p>
           </article>
 
@@ -111,11 +105,10 @@ const NutritionGuidance = () => {
               <Calendar />
             </span>
 
-            <h3 className="feature-title">Strategy Adjustments</h3>
+            <h3 className="feature-title">{t("nutrition.features.adjustmentsTitle")}</h3>
 
             <p className="feature-p">
-              Your plan evolves with you. When life changes or progress
-              plateaus, the strategy is updated to keep you moving forward.
+              {t("nutrition.features.adjustmentsDescription")}
             </p>
           </article>
         </div>
@@ -124,45 +117,44 @@ const NutritionGuidance = () => {
       <section className="program-offers">
         <div className="special-offers">
           <h3 className="offers-title">
-            <Award size={16} /> Special Offers
+            <Award size={16} /> {t("programCommon.specialOffers")}
           </h3>
 
           <div className="offers-grid">
             <div className="offer-card">
               <span className="offer-badge">-10%</span>
 
-              <span className="offer-name">3-Month Prepay</span>
+              <span className="offer-name">{t("programCommon.threeMonthPrepay")}</span>
 
               <p className="offer-description">
-                Pay for 3 months upfront and save 10% on any package.
+                {t("nutrition.offers.threeMonthDescription")}
               </p>
             </div>
 
             <div className="offer-card">
               <span className="offer-badge">-15%</span>
 
-              <span className="offer-name">6-Month Prepay</span>
+              <span className="offer-name">{t("programCommon.sixMonthPrepay")}</span>
 
               <p className="offer-description">
-                Pay for 6 months upfront and save 15% on any package.
+                {t("nutrition.offers.sixMonthDescription")}
               </p>
             </div>
 
             <div className="offer-card">
-              <span className="offer-badge free">Free</span>
+              <span className="offer-badge free">{t("programCommon.free")}</span>
 
-              <span className="offer-name">First Session Free</span>
+              <span className="offer-name">{t("programCommon.firstSessionFree")}</span>
 
               <p className="offer-description">
-                Your very first live training session is completely free no
-                commitment required.
+                {t("nutrition.offers.firstSessionDescription")}
               </p>
             </div>
           </div>
         </div>
 
         <Link to="/" state={{ scrollTo: "contact" }} className="primary-btn">
-          Book Your Free Session
+          {t("programCommon.bookFreeSession")}
         </Link>
       </section>
     </>

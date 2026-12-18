@@ -2,15 +2,21 @@ import { useState } from "react";
 import { Minus, ChevronLeft, ChevronRight, Star } from "lucide-react";
 import "../styles/feedback.css";
 import { testimonials } from "../data/testimonial.js";
+import { useTranslation } from "react-i18next";
 
 const Feedback = () => {
+  const { t } = useTranslation();
+  const translatedTestimonials = t("testimonials", { returnObjects: true });
+  const testimonialsData = Array.isArray(translatedTestimonials)
+    ? translatedTestimonials
+    : testimonials;
   const [index, switchIndex] = useState(0);
 
   const [windowStart, setWindowStart] = useState(0);
-  const visibleCount = Math.min(5, testimonials.length);
+  const visibleCount = Math.min(5, testimonialsData.length);
 
   const nextTestimonial = () => {
-    const newIndex = (index + 1) % testimonials.length;
+    const newIndex = (index + 1) % testimonialsData.length;
 
     if (newIndex === 0) {
       setWindowStart(0);
@@ -22,10 +28,10 @@ const Feedback = () => {
   };
 
   const prevTestimonial = () => {
-    const newIndex = index === 0 ? testimonials.length - 1 : index - 1;
+    const newIndex = index === 0 ? testimonialsData.length - 1 : index - 1;
 
-    if (newIndex === testimonials.length - 1) {
-      setWindowStart(Math.max(testimonials.length - visibleCount, 0));
+    if (newIndex === testimonialsData.length - 1) {
+      setWindowStart(Math.max(testimonialsData.length - visibleCount, 0));
     } else if (newIndex < windowStart) {
       setWindowStart(newIndex);
     }
@@ -41,10 +47,10 @@ const Feedback = () => {
   return (
     <section id="feedback" className="feedback">
       <span className="feedback-span">
-        <Minus /> TESTIMONIALS <Minus />
+        <Minus /> {t("feedback.label")} <Minus />
       </span>
 
-      <h2 className="feedback-h2">What Clients Are Saying</h2>
+      <h2 className="feedback-h2">{t("feedback.title")}</h2>
 
       <div className="testimonial-card">
         <div className="testimonial-content" key={index}>
@@ -52,14 +58,14 @@ const Feedback = () => {
             {Array.from({ length: 5 }).map((_, i) => (
               <Star
                 key={i}
-                fill={i < testimonials[index].rating ? "currentColor" : "none"}
+                fill={i < testimonialsData[index].rating ? "currentColor" : "none"}
               />
             ))}
           </span>
 
-          <p className="description">{testimonials[index].description}</p>
+          <p className="description">{testimonialsData[index].description}</p>
 
-          <strong className="full-name">{testimonials[index].name}</strong>
+          <strong className="full-name">{testimonialsData[index].name}</strong>
         </div>
       </div>
 

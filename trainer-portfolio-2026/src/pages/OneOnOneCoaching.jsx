@@ -8,13 +8,15 @@ import {
   BarChart2,
 } from "lucide-react";
 import "../styles/program-pages.css";
+import { useTranslation } from "react-i18next";
 
 const OneOnOneCoaching = () => {
+  const { t } = useTranslation();
   return (
     <>
       <section className="program-hero">
         <Link to="/" className="back-link">
-          <ArrowLeft size={16} /> Back to Home
+          <ArrowLeft size={16} /> {t("programCommon.backToHome")}
         </Link>
 
         <div className="hero-badges">
@@ -23,25 +25,23 @@ const OneOnOneCoaching = () => {
           </span>
 
           <span className="free-session-badge">
-            <Award size={14} /> First Session Free
+            <Award size={14} /> {t("programCommon.firstSessionFree")}
           </span>
         </div>
 
-        <span className="program-label">IN-PERSON COACHING</span>
+        <span className="program-label">{t("oneOnOne.label")}</span>
 
-        <h1 className="program-h1">Train in Person. See Real Results.</h1>
+        <h1 className="program-h1">{t("oneOnOne.title")}</h1>
 
         <p className="program-description">
-          Personalized in-person sessions with a structured training program,
-          flexible scheduling, and full progress tracking. Your first session is
-          completely free no commitment needed.
+          {t("oneOnOne.description")}
         </p>
       </section>
 
       <section className="program-features">
-        <span className="primary-span">What You Get</span>
+        <span className="primary-span">{t("programCommon.whatYouGet")}</span>
 
-        <h2 className="features-h2">Everything That Is Included</h2>
+        <h2 className="features-h2">{t("programCommon.everythingIncluded")}</h2>
 
         <div className="features-grid">
           <article className="feature-card">
@@ -49,11 +49,10 @@ const OneOnOneCoaching = () => {
               <Award />
             </span>
 
-            <h3 className="feature-title">First Session Is Free</h3>
+            <h3 className="feature-title">{t("oneOnOne.features.firstSessionTitle")}</h3>
 
             <p className="feature-p">
-              Get started with zero risk. See how it works, and decide from
-              there.
+              {t("oneOnOne.features.firstSessionDescription")}
             </p>
           </article>
 
@@ -62,11 +61,10 @@ const OneOnOneCoaching = () => {
               <Calendar />
             </span>
 
-            <h3 className="feature-title">Flexible Scheduling</h3>
+            <h3 className="feature-title">{t("oneOnOne.features.flexibleTitle")}</h3>
 
             <p className="feature-p">
-              You pick the time that fits your life. Sessions are booked around
-              your schedule, not the other way around.
+              {t("oneOnOne.features.flexibleDescription")}
             </p>
           </article>
 
@@ -75,11 +73,10 @@ const OneOnOneCoaching = () => {
               <Target />
             </span>
 
-            <h3 className="feature-title">Individual Training Program</h3>
+            <h3 className="feature-title">{t("oneOnOne.features.individualTitle")}</h3>
 
             <p className="feature-p">
-              Every program is designed specifically for your body, goals, and
-              starting point. Nothing generic, nothing copy-pasted.
+              {t("oneOnOne.features.individualDescription")}
             </p>
           </article>
 
@@ -88,12 +85,10 @@ const OneOnOneCoaching = () => {
               <BarChart2 />
             </span>
 
-            <h3 className="feature-title">Progress Tracking</h3>
+            <h3 className="feature-title">{t("oneOnOne.features.progressTitle")}</h3>
 
             <p className="feature-p">
-              Ongoing measurement and regular reviews of your results so you
-              always have a clear picture of where you stand and where you are
-              headed.
+              {t("oneOnOne.features.progressDescription")}
             </p>
           </article>
         </div>
@@ -102,45 +97,44 @@ const OneOnOneCoaching = () => {
       <section className="program-offers">
         <div className="special-offers">
           <h3 className="offers-title">
-            <Award size={16} /> Special Offers
+            <Award size={16} /> {t("programCommon.specialOffers")}
           </h3>
 
           <div className="offers-grid">
             <div className="offer-card">
               <span className="offer-badge">-10%</span>
 
-              <span className="offer-name">3-Month Prepay</span>
+              <span className="offer-name">{t("programCommon.threeMonthPrepay")}</span>
 
               <p className="offer-description">
-                Pay for 3 months upfront and save 10% on any package.
+                {t("oneOnOne.offers.threeMonthDescription")}
               </p>
             </div>
 
             <div className="offer-card">
               <span className="offer-badge">-15%</span>
 
-              <span className="offer-name">6-Month Prepay</span>
+              <span className="offer-name">{t("programCommon.sixMonthPrepay")}</span>
 
               <p className="offer-description">
-                Pay for 6 months upfront and save 15% on any package.
+                {t("oneOnOne.offers.sixMonthDescription")}
               </p>
             </div>
 
             <div className="offer-card">
-              <span className="offer-badge free">Free</span>
+              <span className="offer-badge free">{t("programCommon.free")}</span>
 
-              <span className="offer-name">First Session Free</span>
+              <span className="offer-name">{t("programCommon.firstSessionFree")}</span>
 
               <p className="offer-description">
-                Your very first live training session is completely free no
-                commitment required.
+                {t("oneOnOne.offers.firstSessionDescription")}
               </p>
             </div>
           </div>
         </div>
 
         <Link to="/" state={{ scrollTo: "contact" }} className="primary-btn">
-          Book Your Free Session
+          {t("programCommon.bookFreeSession")}
         </Link>
       </section>
     </>

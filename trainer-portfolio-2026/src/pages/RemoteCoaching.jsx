@@ -9,34 +9,34 @@ import {
   Award,
 } from "lucide-react";
 import "../styles/program-pages.css";
+import { useTranslation } from "react-i18next";
 
 const RemoteCoaching = () => {
+  const { t } = useTranslation();
   return (
     <>
       <section className="program-hero">
         <Link to="/" className="back-link">
-          <ArrowLeft size={16} /> Back to Home
+          <ArrowLeft size={16} /> {t("programCommon.backToHome")}
         </Link>
 
         <span className="program-icon">
           <Monitor />
         </span>
 
-        <span className="program-label">TRAIN FROM ANYWHERE</span>
+        <span className="program-label">{t("remote.label")}</span>
 
-        <h1 className="program-h1">Your Coach. Your Schedule. Anywhere.</h1>
+        <h1 className="program-h1">{t("remote.title")}</h1>
 
         <p className="program-description">
-          Fully personalized online coaching with regular communication, video
-          technique corrections, workout tracking, and program adjustments
-          whenever your progress demands it.
+          {t("remote.description")}
         </p>
       </section>
 
       <section className="program-features">
-        <span className="primary-span">What You Get</span>
+        <span className="primary-span">{t("programCommon.whatYouGet")}</span>
 
-        <h2 className="features-h2">Everything That Is Included</h2>
+        <h2 className="features-h2">{t("programCommon.everythingIncluded")}</h2>
 
         <div className="features-grid">
           <article className="feature-card">
@@ -44,11 +44,10 @@ const RemoteCoaching = () => {
               <Target />
             </span>
 
-            <h3 className="feature-title">Individual Approach</h3>
+            <h3 className="feature-title">{t("remote.features.individualTitle")}</h3>
 
             <p className="feature-p">
-              Every program is built from scratch around your goals, fitness
-              level, equipment, and schedule.
+              {t("remote.features.individualDescription")}
             </p>
           </article>
 
@@ -57,11 +56,10 @@ const RemoteCoaching = () => {
               <Calendar />
             </span>
 
-            <h3 className="feature-title">Train Anywhere, Anytime</h3>
+            <h3 className="feature-title">{t("remote.features.anywhereTitle")}</h3>
 
             <p className="feature-p">
-              At the gym, at home, or on the road — your program travels with
-              you. No fixed location, no fixed time.
+              {t("remote.features.anywhereDescription")}
             </p>
           </article>
 
@@ -70,11 +68,10 @@ const RemoteCoaching = () => {
               <Users />
             </span>
 
-            <h3 className="feature-title">Regular Communication</h3>
+            <h3 className="feature-title">{t("remote.features.communicationTitle")}</h3>
 
             <p className="feature-p">
-              Consistent check-ins and direct messaging to keep you on track,
-              answer questions, and keep motivation high throughout the week.
+              {t("remote.features.communicationDescription")}
             </p>
           </article>
 
@@ -83,11 +80,10 @@ const RemoteCoaching = () => {
               <BarChart2 />
             </span>
 
-            <h3 className="feature-title">Workout Tracking</h3>
+            <h3 className="feature-title">{t("remote.features.trackingTitle")}</h3>
 
             <p className="feature-p">
-              Every session is logged and tracked so your progress is always
-              visible.
+              {t("remote.features.trackingDescription")}
             </p>
           </article>
 
@@ -96,12 +92,10 @@ const RemoteCoaching = () => {
               <Monitor />
             </span>
 
-            <h3 className="feature-title">Video Technique Corrections</h3>
+            <h3 className="feature-title">{t("remote.features.videoTitle")}</h3>
 
             <p className="feature-p">
-              Submit exercise videos and receive detailed, specific feedback on
-              your form and execution the same quality of coaching you get in
-              person.
+              {t("remote.features.videoDescription")}
             </p>
           </article>
         </div>
@@ -112,16 +106,16 @@ const RemoteCoaching = () => {
           </span>
 
           <div className="requirements-content">
-            <h3 className="requirements-title">Client Requirements</h3>
+            <h3 className="requirements-title">{t("remote.features.requirementsTitle")}</h3>
 
             <span className="requirement-item">
               {" "}
-              Minimum 1 exercise video per session
+              {t("remote.features.videoRequirement")}
             </span>
 
             <span className="requirement-item">
               {" "}
-              Log your working weights in the session tracker after each workout
+              {t("remote.features.weightsRequirement")}
             </span>
           </div>
         </div>
@@ -132,45 +126,44 @@ const RemoteCoaching = () => {
       <section className="program-offers">
         <div className="special-offers">
           <h3 className="offers-title">
-            <Award size={16} /> Special Offers
+            <Award size={16} /> {t("programCommon.specialOffers")}
           </h3>
 
           <div className="offers-grid">
             <div className="offer-card">
               <span className="offer-badge">-10%</span>
 
-              <span className="offer-name">3-Month Prepay</span>
+              <span className="offer-name">{t("programCommon.threeMonthPrepay")}</span>
 
               <p className="offer-description">
-                Pay for 3 months upfront and save 10% on any package.
+                {t("remote.offers.threeMonthDescription")}
               </p>
             </div>
 
             <div className="offer-card">
               <span className="offer-badge">-15%</span>
 
-              <span className="offer-name">6-Month Prepay</span>
+              <span className="offer-name">{t("programCommon.sixMonthPrepay")}</span>
 
               <p className="offer-description">
-                Pay for 6 months upfront and save 15% on any package.
+                {t("remote.offers.sixMonthDescription")}
               </p>
             </div>
 
             <div className="offer-card">
-              <span className="offer-badge free">Free</span>
+              <span className="offer-badge free">{t("programCommon.free")}</span>
 
-              <span className="offer-name">First Session Free</span>
+              <span className="offer-name">{t("programCommon.firstSessionFree")}</span>
 
               <p className="offer-description">
-                Your very first live training session is completely free no
-                commitment required.
+                {t("remote.offers.firstSessionDescription")}
               </p>
             </div>
           </div>
         </div>
 
         <Link to="/" state={{ scrollTo: "contact" }} className="primary-btn">
-          Book Your Free Session
+          {t("programCommon.bookFreeSession")}
         </Link>
       </section>
     </>
