@@ -1,0 +1,161 @@
+{
+  "navbar": {
+    "toggleMenu": "Toggle menu",
+    "about": "About",
+    "services": "Services",
+    "feedback": "Feedback",
+    "contact": "Contact"
+  },
+  "hero": {
+    "badge": "Certified Fitness Coach",
+    "titleBefore": "Take the first step towards a ",
+    "titleHighlight": "better version of yourself",
+    "description": "It is time to stop putting off your health and build the body you have always wanted to live in. As your coach, I will help you improve your health and shape through proper movement and sustainable habits, without extremes and starvation.",
+    "bookNow": "Book Now",
+    "viewServices": "View Services",
+    "clientsCoached": "Clients Coached",
+    "successRate": "Success Rate",
+    "monthsExperience": "Months Experience"
+  },
+  "about": {
+    "label": "About",
+    "title": "Built on Science. Driven by Results.",
+    "description1": "My name is Venelin Hristov and I have been doing powerlifting for 3 years. I have completed a powerlifting instructor course at the National Sports Academy, as well as the 14th Strong by Science Fitness Coaching Academy.",
+    "description2": "I am currently continuing my development in the mentoring program of the Strong by Science Pro Academy and the Vasil Levski National Sports Academy. My goal is to help people become stronger, healthier and more confident in their bodies, using scientifically proven methods, by adapting training to the person's life, and not the person's life to training.",
+    "videoLabel": "Venelin Hristov, certified fitness coach"
+  },
+  "services": {
+    "label": "Services",
+    "title": "Choose Your Path Forward",
+    "description": "Three distinct programs designed for different needs, schedules, and goals.",
+    "inPersonLabel": "In-Person Training",
+    "inPersonTitle": "Live Training",
+    "inPersonDescription": "Individual in-person training with flexible scheduling, unlimited sessions, and a custom program built specifically for your goals. Your first session is free.",
+    "onlineLabel": "Train Anywhere",
+    "onlineTitle": "Online Coaching",
+    "onlineDescription": "A complete online training experience - custom weekly programs, feedback to your videos, and direct support wherever you are in the world.",
+    "nutritionLabel": "Fuel Your Performance",
+    "nutritionTitle": "Nutrition Guidance",
+    "nutritionDescription": "Precision nutrition coaching tailored to your goals, metabolic needs, and lifestyle. Science-based methods.",
+    "viewMore": "View More"
+  },
+  "feedback": {
+    "label": "TESTIMONIALS",
+    "title": "What Clients Are Saying"
+  },
+  "testimonials": [
+    {
+      "rating": 5,
+      "description": "I am extremely satisfied with working with Venelin! The programs are structured quite precisely and clearly. Communication is at a high level, I always get quick, clear and professional answers to my questions. Thanks to his approach, I feel motivated, train correctly and see real progress in each muscle group with each passing month.",
+      "name": "Antonio Ilchev"
+    },
+    {
+      "rating": 5,
+      "description": "I am satisfied with the service. We have been working together for a year now; during this time, my strength has increased significantly, my shoulder pain has disappeared, and my muscle mass has grown!",
+      "name": "Miroslav"
+    },
+    {
+      "rating": 5,
+      "description": "I started training primarily to lose fat and strengthen my wrist. Over time, the wrist pain subsided, and now the goal is to increase muscle mass. With a fantastic trainer like Veni, anything is achievable. He maintains discipline and provides feedback after every workout. He is also open to suggestions and adjustments regarding exercises, training load, and the program itself.",
+      "name": "Desislava Hristova"
+    },
+    {
+      "rating": 5,
+      "description": "I have been working with him for 5 months now and I am extremely happy with the results. I managed to lose fat and gain muscle mass at the same time. The communication is always professional, he constantly monitors my progress, motivates me and approaches every situation with understanding. I recommend him to anyone looking for a true professional who not only trains others, but has also pursued his own goals.",
+      "name": "George Gulubov"
+    },
+    {
+      "rating": 5,
+      "description": "I am extremely pleased with our work together. I achieved results that I did not believe were possible. I lost weight, my body became tighter and more toned, and I receive many compliments about the change. The workouts are challenging and motivating. Every time I leave tired, but satisfied and eager for the next workout. Thank you for your professionalism, support, and attitude!",
+      "name": "Gabriela Hristova"
+    }
+  ],
+  "contact": {
+    "title": "Ready to Start Your Transformation?",
+    "description": "Book a free 30-minute call. We will talk through your goals, assess your current situation, and determine the right program for you. No commitment required."
+  },
+  "footer": {
+    "locationLabel": "Location on Google Maps",
+    "copyright": "© 2026 Venelin Hristov. All rights reserved."
+  },
+  "programCommon": {
+    "backToHome": "Back to Home",
+    "whatYouGet": "What You Get",
+    "everythingIncluded": "Everything That Is Included",
+    "specialOffers": "Special Offers",
+    "threeMonthPrepay": "3-Month Prepay",
+    "sixMonthPrepay": "6-Month Prepay",
+    "firstSessionFree": "First Session Free",
+    "bookFreeSession": "Book Your Free Session",
+    "free": "Free"
+  },
+  "oneOnOne": {
+    "label": "IN-PERSON COACHING",
+    "title": "Train in Person. See Real Results.",
+    "description": "Personalized in-person sessions with a structured training program, flexible scheduling, and full progress tracking. Your first session is completely free - no commitment needed.",
+    "features": {
+      "firstSessionTitle": "First Session Is Free",
+      "firstSessionDescription": "Get started with zero risk. See how it works, and decide from there.",
+      "flexibleTitle": "Flexible Scheduling",
+      "flexibleDescription": "You pick the time that fits your life. Sessions are booked around your schedule, not the other way around.",
+      "individualTitle": "Individual Training Program",
+      "individualDescription": "Every program is designed specifically for your body, goals, and starting point. Nothing generic, nothing copy-pasted.",
+      "progressTitle": "Progress Tracking",
+      "progressDescription": "Ongoing measurement and regular reviews of your results so you always have a clear picture of where you stand and where you are headed."
+    },
+    "offers": {
+      "threeMonthDescription": "Pay for 3 months upfront and save 10% on any package.",
+      "sixMonthDescription": "Pay for 6 months upfront and save 15% on any package.",
+      "firstSessionDescription": "Your very first live training session is completely free - no commitment required."
+    }
+  },
+  "remote": {
+    "label": "TRAIN FROM ANYWHERE",
+    "title": "Your Coach. Your Schedule. Anywhere.",
+    "description": "Fully personalized online coaching with regular communication, video technique corrections, workout tracking, and program adjustments whenever your progress demands it.",
+    "features": {
+      "individualTitle": "Individual Approach",
+      "individualDescription": "Every program is built from scratch around your goals, fitness level, equipment, and schedule.",
+      "anywhereTitle": "Train Anywhere, Anytime",
+      "anywhereDescription": "At the gym, at home, or on the road - your program travels with you. No fixed location, no fixed time.",
+      "communicationTitle": "Regular Communication",
+      "communicationDescription": "Consistent check-ins and direct messaging to keep you on track, answer questions, and keep motivation high throughout the week.",
+      "trackingTitle": "Workout Tracking",
+      "trackingDescription": "Every session is logged and tracked so your progress is always visible.",
+      "videoTitle": "Video Technique Corrections",
+      "videoDescription": "Submit exercise videos and receive detailed, specific feedback on your form and execution - the same quality of coaching you get in person.",
+      "requirementsTitle": "Client Requirements",
+      "videoRequirement": "Minimum 1 exercise video per session",
+      "weightsRequirement": "Log your working weights in the session tracker after each workout"
+    },
+    "offers": {
+      "threeMonthDescription": "Pay for 3 months upfront and save 10% on any package.",
+      "sixMonthDescription": "Pay for 6 months upfront and save 15% on any package.",
+      "firstSessionDescription": "Your very first live training session is completely free - no commitment required."
+    }
+  },
+  "nutrition": {
+    "label": "SUSTAINABLE RESULTS",
+    "title": "A Strategy Built Around Your Life.",
+    "description": "An individual nutrition plan built on proven, sustainable methods designed to help you reach your goals without deprivation, without stress, and without sacrificing the things you enjoy.",
+    "features": {
+      "strategyTitle": "Individual Strategy",
+      "strategyDescription": "A personalized nutrition plan tailored to your goals, lifestyle, food preferences, and daily schedule.",
+      "methodsTitle": "Proven & Sustainable Methods",
+      "methodsDescription": "Evidence-based strategies that produce real, lasting results - no fad diets, no extreme approaches.",
+      "deprivationTitle": "No Deprivation",
+      "deprivationDescription": "No foods are off the table. You will learn how to include everything you enjoy while still consistently moving toward your goals.",
+      "stressTitle": "No Stress",
+      "stressDescription": "Simple, clear guidelines that integrate into your real life - without obsessing over every meal or feeling anxious about food.",
+      "trackingTitle": "Progress Tracking",
+      "trackingDescription": "Regular check-ins to review your data and evaluate how your body is responding. Nothing is guesswork.",
+      "adjustmentsTitle": "Strategy Adjustments",
+      "adjustmentsDescription": "Your plan evolves with you. When life changes or progress plateaus, the strategy is updated to keep you moving forward."
+    },
+    "offers": {
+      "threeMonthDescription": "Pay for 3 months upfront and save 10% on any package.",
+      "sixMonthDescription": "Pay for 6 months upfront and save 15% on any package.",
+      "firstSessionDescription": "Your very first live training session is completely free - no commitment required."
+    }
+  }
+}
