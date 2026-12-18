@@ -42,6 +42,23 @@
     padding: 0.3rem;
 }
 
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.language-button {
+    min-width: 2.5rem;
+    padding: 0.35rem 0.55rem;
+    border: 1px solid var(--primary);
+    border-radius: 999px;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+}
+
 
 @media (min-width: 768px) {
   .navbar {
