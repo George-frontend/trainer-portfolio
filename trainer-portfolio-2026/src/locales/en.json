@@ -30,10 +30,10 @@
     "description": "Three distinct programs designed for different needs, schedules, and goals.",
     "inPersonLabel": "In-Person Training",
     "inPersonTitle": "Live Training",
-    "inPersonDescription": "Individual in-person training with flexible scheduling, unlimited sessions, and a custom program built specifically for your goals. Your first session is free.",
+    "inPersonDescription": "Individual in-person training with flexible scheduling and a custom program built specifically for your goals. Your first session is free.",
     "onlineLabel": "Train Anywhere",
     "onlineTitle": "Online Coaching",
-    "onlineDescription": "A complete online training experience - custom weekly programs, feedback to your videos, and direct support wherever you are in the world.",
+    "onlineDescription": "A complete online training plan, custom weekly programs, feedback to your videos, and direct support wherever you are in the world.",
     "nutritionLabel": "Fuel Your Performance",
     "nutritionTitle": "Nutrition Guidance",
     "nutritionDescription": "Precision nutrition coaching tailored to your goals, metabolic needs, and lifestyle. Science-based methods.",
@@ -46,7 +46,7 @@
   "testimonials": [
     {
       "rating": 5,
-      "description": "I am extremely satisfied with working with Venelin! The programs are structured quite precisely and clearly. Communication is at a high level, I always get quick, clear and professional answers to my questions. Thanks to his approach, I feel motivated, train correctly and see real progress in each muscle group with each passing month.",
+      "description": "I am extremely satisfied with working with Venelin! The programs are structured quite precisely and clearly. Communication is at a high level, I always get quick, clear and professional answers to my questions. Thanks to his approach, I feel motivated, train correctly and see real progress in each passing month.",
       "name": "Antonio Ilchev"
     },
     {
