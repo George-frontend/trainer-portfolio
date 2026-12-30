@@ -83,8 +83,8 @@
     "whatYouGet": "What You Get",
     "everythingIncluded": "Everything That Is Included",
     "specialOffers": "Special Offers",
-    "threeMonthPrepay": "3-Month Prepay",
-    "sixMonthPrepay": "6-Month Prepay",
+    "threeMonthPrepay": "36 workouts Prepay",
+    "sixMonthPrepay": "72 workouts Prepay",
     "firstSessionFree": "First Session Free",
     "bookFreeSession": "Book Your Free Session",
     "free": "Free"
@@ -104,8 +104,8 @@
       "progressDescription": "Ongoing measurement and regular reviews of your results so you always have a clear picture of where you stand and where you are headed."
     },
     "offers": {
-      "threeMonthDescription": "Pay for 3 months upfront and save 10% on any package.",
-      "sixMonthDescription": "Pay for 6 months upfront and save 15% on any package.",
+      "threeMonthDescription": "Pay for 36 workouts upfront and save 10% on any package.",
+      "sixMonthDescription": "Pay for 72 workouts upfront and save 15% on any package.",
       "firstSessionDescription": "Your very first live training session is completely free - no commitment required."
     }
   },
@@ -129,8 +129,8 @@
       "weightsRequirement": "Log your working weights in the session tracker after each workout"
     },
     "offers": {
-      "threeMonthDescription": "Pay for 3 months upfront and save 10% on any package.",
-      "sixMonthDescription": "Pay for 6 months upfront and save 15% on any package.",
+      "threeMonthDescription": "Pay for 36 workouts upfront and save 10% on any package.",
+      "sixMonthDescription": "Pay for 72 workouts upfront and save 15% on any package.",
       "firstSessionDescription": "Your very first live training session is completely free - no commitment required."
     }
   },
@@ -155,8 +155,8 @@
       "bloodTestsDescription": "Interpreting Blood Test Results"
     },
     "offers": {
-      "threeMonthDescription": "Pay for 3 months upfront and save 10% on any package.",
-      "sixMonthDescription": "Pay for 6 months upfront and save 15% on any package.",
+      "threeMonthDescription": "Pay for 36 workouts upfront and save 10% on any package.",
+      "sixMonthDescription": "Pay for 72 workouts upfront and save 15% on any package.",
       "firstSessionDescription": "Your very first live training session is completely free - no commitment required."
     }
   }
