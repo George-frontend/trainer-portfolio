@@ -10,7 +10,7 @@ export const testimonials = [
 
   {
     rating: 5,
-    description: `I am satisfied with the service. We have been working together for a year now; 
+    description: `I am satisfied with the service. We have been working together for a year now 
                     during this time, my strength has increased significantly, 
                     my shoulder pain has disappeared, and my muscle mass has grown!`,
     name: "Miroslav",
