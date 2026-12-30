@@ -1,6 +1,6 @@
-import { Phone } from "lucide-react";
 import "../styles/contact.css";
 import { useTranslation } from "react-i18next";
+import { PopupButton } from "react-calendly";
 
 const Contact = () => {
   const { t } = useTranslation();
@@ -12,9 +12,12 @@ const Contact = () => {
         {t("contact.description")}
       </p>
 
-      <a href="tel:+359877742858" className="phone">
-        <Phone size={12} /> +359 87 7742 858
-      </a>
+      <PopupButton
+        className="pop-up-button"
+        url="https://calendly.com/venelinhristov06/30min"
+        rootElement={document.getElementById("root")}
+        text="Book Now"
+      />
     </section>
   );
 };

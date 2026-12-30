@@ -94,18 +94,18 @@
     transform: scale(1.1);
   }
 
-  .phone {
+  .pop-up-button {
     transition:
       transform 0.2s ease,
       box-shadow 0.2s ease;
   }
 
-  .phone:hover {
+  .pop-up-button:hover {
     transform: translateY(-3px);
     box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
   }
 
-  .phone:active {
+  .pop-up-button:active {
     transform: translateY(-1px) scale(0.97);
   }
 }
