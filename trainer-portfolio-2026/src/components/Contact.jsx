@@ -14,7 +14,7 @@ const Contact = () => {
 
       <PopupButton
         className="pop-up-button"
-        url="https://calendly.com/venelinhristov06/30min"
+        url="https://calendly.com/venelinhristov06/meet-with-me"
         rootElement={document.getElementById("root")}
         text="Book Now"
       />
