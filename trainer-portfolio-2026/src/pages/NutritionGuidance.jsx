@@ -8,6 +8,7 @@ import {
   Clock,
   BarChart2,
   Calendar,
+  Droplet,
 } from "lucide-react";
 import "../styles/program-pages.css";
 import { useTranslation } from "react-i18next";
@@ -109,6 +110,18 @@ const NutritionGuidance = () => {
 
             <p className="feature-p">
               {t("nutrition.features.adjustmentsDescription")}
+            </p>
+          </article>
+
+          <article className="feature-card">
+            <span className="feature-icon">
+              <Droplet />
+            </span>
+
+            <h3 className="feature-title">{t("nutrition.features.bloodTestsTitle")}</h3>
+
+            <p className="feature-p">
+              {t("nutrition.features.bloodTestsDescription")}
             </p>
           </article>
         </div>

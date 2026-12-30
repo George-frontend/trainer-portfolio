@@ -150,7 +150,9 @@
       "trackingTitle": "Progress Tracking",
       "trackingDescription": "Regular check-ins to review your data and evaluate how your body is responding. Nothing is guesswork.",
       "adjustmentsTitle": "Strategy Adjustments",
-      "adjustmentsDescription": "Your plan evolves with you. When life changes or progress plateaus, the strategy is updated to keep you moving forward."
+      "adjustmentsDescription": "Your plan evolves with you. When life changes or progress plateaus, the strategy is updated to keep you moving forward.",
+      "bloodTestsTitle": "Blood Tests",
+      "bloodTestsDescription": "Interpreting Blood Test Results"
     },
     "offers": {
       "threeMonthDescription": "Pay for 3 months upfront and save 10% on any package.",
